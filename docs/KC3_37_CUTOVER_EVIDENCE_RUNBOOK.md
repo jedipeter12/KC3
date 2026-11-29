@@ -19,9 +19,10 @@ values, zero KC3 hours or overrides, and zero correction rows. The separate
 read-only `kc3_37_publication_gate.sql` returned zero reviewed publications,
 zero published Google counts, `client_gate_available=true`, all three old
 Google RPC execute flags false, and the three reject triggers enabled. Thus the
-**current** local target has no published content. The historical 88-place,
-73-Google-row, 399-hour, three-correction state described in the remediation
-plan is not present in this target; counts cannot prove where it went.
+observed local target had no published content at that time. The historical
+88-place, 73-Google-row, 399-hour, three-correction state described in the
+remediation plan was not present there at inspection; counts cannot prove
+where it went.
 
 The detached Docker volumes `supabase_db_KC3ThirdSpaceValidation` (created
 2026-10-29T11:20:07Z) and `supabase_db_KC3_37_Synthetic_Rehearsal`
@@ -116,11 +117,14 @@ remains intact.
    operations are per-place transactions, so record the last committed ledger
    entry after every batch; a later failure does not undo earlier places.
 3. Publish individually approved rows. Preserve stable UUIDs and KC3-owned
-   values. For every affected and unaffected existing ID, compare exact
-   protected values and `updated_at` to the approved before snapshot. Verify
-   published Google IDs/provider rows/Google-hour places are all zero, old RPC
-   execute flags false, reject triggers enabled, and no anonymous direct-table
-   access. Inspect remaining **private** legacy counts separately; zero public
+   values. For every existing ID, compare exact protected values to the
+   approved before snapshot. Require `updated_at` to remain unchanged for
+   untouched IDs; for published matches, record the before/after versions and
+   verify that the timestamp transition corresponds to the approved publisher
+   write and ledger entry. Verify published Google IDs/provider rows/Google-hour
+   places are all zero, old RPC execute flags false, reject triggers enabled,
+   and anonymous direct-table access unavailable. Inspect remaining **private**
+   legacy counts separately; zero public
    Google values is not full historical cleanup.
 4. Verify attribution, navigation destination/label, unavailable or unknown
    hours, duplicate identity selection, and error recovery on Web and native
