@@ -60,6 +60,13 @@ starting source with spreadsheet review and independently maintained hours.
   `docs/KC3_37_READY_EVIDENCE_AUDIT_2026-11-11.md` and
   `docs/KC3_37_OVERTURE_IDENTITY_DECISIONS_2026-11-11.json`. No staging or
   publication occurred.
+  Read-only evidence screening for all 15 seed candidates is recorded in
+  [batch 1](KC3_37_OVERTURE_EVIDENCE_BATCH_2026-11-18.md),
+  [batch 2](KC3_37_OVERTURE_EVIDENCE_BATCH_2_2026-11-18.md), and
+  [batch 3](KC3_37_OVERTURE_EVIDENCE_BATCH_3_2026-11-18.md). These are
+  2026-11-18 observations and proposed review inputs; all cited Place and Hours
+  rows remain Pending. Fresh attended fact, rights, target, and approval checks
+  remain required before any Ready or publication decision.
   A read-only correction-history review found no rows in the now-reset running
   KC3 database; original snapshots still need access and field-level review.
   Two detached PostgreSQL volumes remain uncounted. The bounded audit procedure
