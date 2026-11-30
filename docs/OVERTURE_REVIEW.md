@@ -237,3 +237,10 @@ inspect the ledger and prepare a revised approval file for remaining rows. Do
 not use this command against the curated target until actual rows, protected
 values, history, and secondary-copy dispositions are reviewed. No current
 workbook row has been approved for publication.
+
+## Additional row research, 2026-11-29
+
+The [next ten-row evidence packet](KC3_37_OVERTURE_NEXT_10_EVIDENCE_2026-11-29.md)
+documents read-only findings for P15–P22 and P25–P26. It makes no workbook
+decision or publication request; each row still follows the attended gates
+above.
