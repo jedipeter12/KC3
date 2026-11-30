@@ -237,3 +237,12 @@ inspect the ledger and prepare a revised approval file for remaining rows. Do
 not use this command against the curated target until actual rows, protected
 values, history, and secondary-copy dispositions are reviewed. No current
 workbook row has been approved for publication.
+
+## Additional row research, 2026-11-29
+
+The [next 50-row evidence packet](KC3_37_OVERTURE_NEXT_50_EVIDENCE_2026-11-29.md)
+records read-only, row-specific research for Pending Place rows P62–P114,
+excluding P64, P86 and P90 because their seed-match evidence was already
+documented. It identifies municipal-boundary, identity, access, lifecycle and
+Hours questions for attended review. It changes no workbook decisions and
+authorizes no publication.
