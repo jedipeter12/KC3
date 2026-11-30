@@ -79,6 +79,13 @@ the workbook. Existing seed matches from the evaluation are suggestions, not
 approved mappings. Multiple Ready candidates cannot target one KC3 ID. Names
 shared by genuinely different locations must not be collapsed.
 
+## Additional row research, 2026-11-29
+
+The [next twenty-row evidence packet](KC3_37_OVERTURE_NEXT_20_EVIDENCE_2026-11-29.md)
+documents read-only findings for P27–P35, P37–P38, P40–P44 and P46–P49. It
+proposes no Ready status or workbook edit; each row still follows the attended
+rules above.
+
 ## Operator workflow
 
 No Overture account or API key is needed. Use the pinned project runtime for
