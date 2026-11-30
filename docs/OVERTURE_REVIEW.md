@@ -24,6 +24,11 @@ workbook; the agent/operator can extract the two review tables to CSV.
 - Licenses: complete CDLA/Apache text, Foursquare NOTICE, source attribution,
   CC0 link, and a prominent account of KC3's subset/mapping/format changes.
 
+The [2026-11-29 research packet](KC3_37_OVERTURE_NEXT_11_EVIDENCE_2026-11-29.md)
+records additional, read-only findings for P2–P8 and P11–P14. It proposes no
+Ready status or workbook edit; each row still follows the attended review rules
+below.
+
 Amber marks Pending review, initial verification flags, unknown address
 precision, non-open lifecycle, and low existence confidence. Blue marks empty
 address/postcode/website/review-date/lifecycle and empty hours/evidence fields.
