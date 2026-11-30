@@ -172,6 +172,12 @@ conflicts, and never publishes or retires data. See
 [Overture Reconciliation](OVERTURE_RECONCILIATION.md). This does not complete
 spreadsheet review or authorize a Google-content export.
 
+## Additional row research after P49, 2026-11-29
+
+The [next ten-row evidence packet](KC3_37_OVERTURE_NEXT_10B_EVIDENCE_2026-11-29.md)
+documents read-only findings for P50–P52, P54–P57 and P59–P61. It changes no
+workbook decision; each row still follows the attended gates above.
+
 ## Reviewed publication path (implementation prepared 2026-11-01)
 
 `20261101000000_reviewed_overture_publication.sql` adds a private source
